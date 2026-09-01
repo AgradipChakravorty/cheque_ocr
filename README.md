@@ -105,7 +105,7 @@ Bash
 sh path/to/tomcat/bin/startup.sh
 Fire up a web browser window and load the application interface panel context root url mapping:
 
-👉 http://localhost:8080/upload.jsp
+👉 http://localhost:8080/cheque-ocr-1.0/upload.jsp
 
 
 ------------------------------------------------------------------------------------------------------------------------------------------
