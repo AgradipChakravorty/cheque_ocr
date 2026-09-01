@@ -4,12 +4,16 @@ An intelligent, web-based banking utility that automates financial data extracti
 Benefits - Reduces manual data entry, improves processing speed, minimizes human errors
 ------------------------------------------------------------------------------------------------------------------------------------------
 
-## 🚀 Key Features
+## Key Features
 
 * **Asynchronous Multi-part File Ingestion:** Efficiently buffers and processes raw image streams using Java Servlet 3.1 `@MultipartConfig` specs.
 * **Dynamic Cross-Platform Core:** Features automated operating system and hardware architecture detection (Windows, Linux, Intel Mac, and Apple Silicon Mac) to configure JNA library paths dynamically without manual code modifications.
 * **Targeted Token Regular Expressions:** Implements precise algorithmic regex blueprints to isolate standard Indian banking formats (e.g., standard 11-character alphanumeric IFSC string tracking).
 * **MVC Architecture Blueprint:** Strict separation of data mapping templates (Models), routing lifecycle handlers (Controllers), and server-rendered verification forms (Views).
+
+Working Project Demo-
+https://github.com/user-attachments/assets/a3a23b72-6b21-44c4-a49a-2910201ef938
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
