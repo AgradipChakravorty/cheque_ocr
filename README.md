@@ -12,7 +12,9 @@ Benefits - Reduces manual data entry, improves processing speed, minimizes human
 * **MVC Architecture Blueprint:** Strict separation of data mapping templates (Models), routing lifecycle handlers (Controllers), and server-rendered verification forms (Views).
 
 Working Project Demo-
-https://github.com/user-attachments/assets/a3a23b72-6b21-44c4-a49a-2910201ef938
+
+https://github.com/user-attachments/assets/78f0a16f-1814-4971-904d-6f39566c1f3e
+
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
